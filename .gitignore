@@ -1,0 +1,12 @@
+# Ignore the Syntra directory
+/Syntra
+
+# Ignore venv
+/venv
+
+# Ignore test files
+/_doc/test_files
+
+
+# Ignore ingestion uploads
+/Backend/media/ingestion_uploads
